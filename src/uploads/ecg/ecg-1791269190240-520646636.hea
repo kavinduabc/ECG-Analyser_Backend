@@ -1,0 +1,4 @@
+sample 2 360 3600
+sample.dat 16 200/mV 16 0 0 0 0 MLII
+sample.dat 16 200/mV 16 0 0 0 0 V1
+# Synthetic example record
